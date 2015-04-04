@@ -1,0 +1,1 @@
+[NuGet](https://www.nuget.org/packages/System-Data-Generic/)
