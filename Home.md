@@ -1,5 +1,7 @@
 Welcome to System Data Generic. The SDC is a lightweight framework, enabling quick access to any SQL database (server, express, localdb). The frameworks holds a set of specific methods to retrieve and execute SQL statements, including simple use and configuration.
 
+NuGet package here - https://www.nuget.org/packages/System-Data-Generic/.
+
 **Version history**
 * 1.6.6 - Added support for connection pool clearance.
 * 1.6.0 - Moved to .NET framework 4.5.
