@@ -4,13 +4,6 @@ Nested object mappings using the ExecuteNObjects method; provide a way to map hi
 
 ## Scenario 2 - Left joins by two tables
 
-`|---------|     |---------|
-| Table A | --> |         |
-|---------|     | Table B |
-				|         |
-				|---------|
-`
-
 As an example the reader may return the following query. For each Table A, there can be multiple Table B's by the join.
 
 Table A							Table B
