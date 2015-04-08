@@ -3,6 +3,8 @@ Welcome to System Data Generic. The SDC is a lightweight framework, enabling qui
 NuGet package here - https://www.nuget.org/packages/System-Data-Generic/.
 
 **Version history**
+* 1.9.0 - N-tier object support added.
+* 1.7.0 - Clean up and attribute validation.
 * 1.6.6 - Added support for connection pool clearance.
 * 1.6.0 - Moved to .NET framework 4.5.
 * 1.3.5 - Added support for Windows Azure configuration. The support use lazy binding, and does not required dependencies on the Azure SDK of any version.
